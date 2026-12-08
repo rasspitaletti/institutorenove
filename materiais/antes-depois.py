@@ -1,7 +1,7 @@
 # Gera os pares de antes e depois do site. Só recorte, alinhamento geométrico e redimensionamento:
 # cor, luz e pele ficam como no original, para não alterar o resultado.
 import numpy as np, cv2
-from PIL import Image, ImageOps
+from PIL import Image, ImageOps, ImageFilter
 import pillow_heif; pillow_heif.register_heif_opener()
 O='materiais/originais/'; S='site/img/ad/'
 import os; os.makedirs(S, exist_ok=True)
@@ -51,3 +51,9 @@ for n, (fa, fb) in {'labios-2': ('IMG_5285.HEIC', 'IMG_5291.HEIC')}.items():
 
 # montagens de antes e depois que já estão no catálogo (PDF)
 a, b = split('materiais/pdf-imagens/p09_x1225.jpeg'); save(a, b, 'harmonizacao', a.width / a.height)
+
+# Barriga: print de celular enviado ao Drive (IMG-20261208-WA0003.jpg); fotos lado a lado com divisória branca em x=292-296
+im = Image.open('materiais/originais/drive/IMG-20261208-WA0003.jpg').convert('RGB')
+for nome, box in (('antes', (0, 497, 291, 780)), ('depois', (297, 497, 589, 780))):
+    c = im.crop(box); c = c.resize((640, int(c.height * 640 / c.width)), Image.LANCZOS)
+    c.filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=2)).save(f'site/img/ad/barriga-{nome}.webp', quality=82, method=6)
