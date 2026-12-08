@@ -1,0 +1,32 @@
+TASTESKILL · INSPECT   site/index.html
+
+MEASURED (first viewport listed)
+  hero headline   "Estética que respeita sua essência"  5 words · 2 line(s) · 66.2px (4.6vw) · Cormorant Garamond 300 · tracking -0.015em · leading 1.02
+  @768px          1 line(s) · 50px
+  @390px          2 line(s) · 35.9px
+  typefaces       Montserrat 83%, Cormorant Garamond 17%
+  sizes in use    14 / 17 / 20 / 23 / 52 / 66 / 78 px   body 17px / 1.6
+  colour          page #f3f1ee · sections #1c1712 #ebe7e0 #ffffff #f3f1ee · button #ebe7e0
+  page            9 screens · 561 words · 54 images · hero media 35% img
+  headings        11 · longest 2 line(s) · median 3 words
+
+WARN — fix, or be able to defend
+  [palette-cream] @1440px (+768, 390)  Yellow-cream background (page background #f3f1ee, section #ebe7e0, section #f3f1ee).
+      → Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.
+  [no-footage] @1440px  No video anywhere on the page.
+      → Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject.
+
+LOOK AT THE RENDER — open these with your image viewer / Read tool before saying anything about quality:
+  desktop 1440px  .taste-skill/inspect/desktop-fold.jpg
+                  .taste-skill/inspect/desktop-page-01.jpg
+                  .taste-skill/inspect/desktop-page-02.jpg
+                  .taste-skill/inspect/desktop-page-03.jpg
+  tablet 768px    .taste-skill/inspect/tablet-fold.jpg
+                  .taste-skill/inspect/tablet-page-01.jpg
+                  .taste-skill/inspect/tablet-page-02.jpg
+  mobile 390px    .taste-skill/inspect/mobile-fold.jpg
+                  .taste-skill/inspect/mobile-page-01.jpg
+                  .taste-skill/inspect/mobile-page-02.jpg
+
+report: .taste-skill/inspect/report.json
+RESULT: 0 FAIL, 2 WARN — measurements pass. Passing the meter is the floor, not the grade: score the screenshots with references/critique.md.

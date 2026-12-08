@@ -1,0 +1,2432 @@
+{
+ "url": "site/index.html",
+ "at": "2026-12-08T14:35:20.615Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.88,
+    0.52,
+    0.58,
+    0.46,
+    0.36,
+    0.93,
+    0.58,
+    0.78,
+    0.48
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 8,
+    "transitions": 30,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8098,
+     "screens": 9,
+     "words": 561,
+     "img": 54,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dra-sala-640.webp",
+      "clinica-recepcao-640.webp",
+      "dra-sorriso-640.webp",
+      "labios-antes.webp",
+      "labios-depois.webp",
+      "harmonizacao-facial.webp",
+      "preenchimento-labial.webp",
+      "rinomodelacao.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "chars": 34,
+     "lines": 2,
+     "size": 66.2,
+     "vw": 4.6,
+     "font": "Cormorant Garamond",
+     "weight": 300,
+     "tracking": -0.015,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.42,
+     "top": 503,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "lines": 2,
+     "size": 66.2,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "Estética que respeita sua essência",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 66.2,
+      "vw": 4.6,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 503,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prazer, sou a Dra. Roselaine Ferreira!",
+      "words": 6,
+      "chars": 38,
+      "lines": 2,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 1100,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+15",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1543,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "200 m²",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1543,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "+5 mil",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1640,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2020",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 1640,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Antes e depois",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2075,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Catálogo de procedimentos",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 3111,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "De 40 m² a um Instituto de 200 m²",
+      "words": 9,
+      "chars": 33,
+      "lines": 2,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4717,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Perguntas frequentes",
+      "words": 2,
+      "chars": 20,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 5823,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Agende sua avaliação",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 6692,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 0.83,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.17,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      23,
+      52,
+      66,
+      78
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.2
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond",
+      "text": "Antes e depois"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ee",
+     "bodyBgHsl": {
+      "h": 36,
+      "s": 0.17,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1c1712",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 0.22,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe7e0",
+       "top": 2075,
+       "hsl": {
+        "h": 38,
+        "s": 0.22,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2075,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f3f1ee",
+       "top": 7482,
+       "hsl": {
+        "h": 36,
+        "s": 0.17,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#2b211a",
+       "share": 0.67
+      },
+      {
+       "color": "#5f5348",
+       "share": 0.18
+      },
+      {
+       "color": "#ece5da",
+       "share": 0.1
+      },
+      {
+       "color": "#7d6030",
+       "share": 0.04
+      },
+      {
+       "color": "#d8c19a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ebe7e0",
+      "hsl": {
+       "h": 38,
+       "s": 0.22,
+       "l": 0.9
+      },
+      "fg": "#2b211a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 12,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Pular para o conteúdo",
+      "Agendar avaliação",
+      "Agendar avaliação"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 16,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.35
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 118,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond",
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8098,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 29,
+      "media": 2,
+      "middle": 20,
+      "heading": {
+       "text": "Estética que respeita sua essência",
+       "size": 66,
+       "tag": "h1"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 769,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#dra.sobre",
+      "tag": "section",
+      "top": 900,
+      "height": 975,
+      "words": 209,
+      "media": 1,
+      "middle": 130,
+      "heading": {
+       "text": "Prazer, sou a Dra. Roselaine Ferreira!",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 79,
+      "textLeft": 730,
+      "textRight": 79,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "section#resultados.ad",
+      "tag": "section",
+      "top": 1875,
+      "height": 1035,
+      "words": 86,
+      "media": 2,
+      "middle": 130,
+      "heading": {
+       "text": "Antes e depois",
+       "size": 78,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "div.proc__intro",
+      "tag": "div",
+      "top": 3111,
+      "height": 292,
+      "words": 48,
+      "media": 0,
+      "middle": 8,
+      "heading": {
+       "text": "A especialidade da Dra. Roselaine é a Harmonização",
+       "size": 23,
+       "tag": "p"
+      },
+      "left": 72,
+      "right": 95,
+      "textLeft": 72,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.proc__lista",
+      "tag": "div",
+      "top": 3435,
+      "height": 952,
+      "words": 112,
+      "media": 7,
+      "middle": 20,
+      "heading": {
+       "text": "Harmonização facial",
+       "size": 23,
+       "tag": "h3"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 82,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#instituto.inst",
+      "tag": "section",
+      "top": 4588,
+      "height": 1035,
+      "words": 45,
+      "media": 3,
+      "middle": 130,
+      "heading": {
+       "text": "De 40 m² a um Instituto de 200 m²",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 188,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#duvidas.faq",
+      "tag": "section",
+      "top": 5623,
+      "height": 925,
+      "words": 154,
+      "media": 0,
+      "middle": 167,
+      "heading": {
+       "text": "Perguntas frequentes",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 164,
+      "textLeft": 72,
+      "textRight": 164,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#agendamento.agenda",
+      "tag": "section",
+      "top": 6548,
+      "height": 934,
+      "words": 60,
+      "media": 1,
+      "middle": 155,
+      "heading": {
+       "text": "Agende sua avaliação",
+       "size": 78,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 755,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.rodape",
+      "tag": "footer",
+      "top": 7482,
+      "height": 616,
+      "words": 52,
+      "media": 1,
+      "middle": 13,
+      "heading": {
+       "text": "Dra. Roselaine Ferreira",
+       "size": 23,
+       "tag": "strong"
+      },
+      "left": 72,
+      "right": 381,
+      "textLeft": 72,
+      "textRight": 381,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 4376,
+      "height": 336
+     },
+     {
+      "top": 5492,
+      "height": 324
+     },
+     {
+      "top": 6400,
+      "height": 280
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Estética que respeita sua essência",
+      "size": 66,
+      "top": 503,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 730,
+      "n": 14
+     },
+     {
+      "x": 72,
+      "n": 9
+     },
+     {
+      "x": 644,
+      "n": 6
+     },
+     {
+      "x": 840,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.1,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 360,
+     "h": 360
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.89,
+    0.74,
+    0.61,
+    0.33,
+    0.64,
+    0.55,
+    1,
+    0.82,
+    0.89,
+    0.9,
+    0.35
+   ],
+   "motion": {
+    "elements": 37,
+    "css": 8,
+    "transitions": 29,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10895,
+     "screens": 10.6,
+     "words": 503,
+     "img": 54,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dra-sala-640.webp",
+      "clinica-recepcao-640.webp",
+      "dra-sorriso-1100.webp",
+      "labios-antes.webp",
+      "labios-depois.webp",
+      "harmonizacao-facial.webp",
+      "preenchimento-labial.webp",
+      "rinomodelacao.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "chars": 34,
+     "lines": 1,
+     "size": 50,
+     "vw": 6.5,
+     "font": "Cormorant Garamond",
+     "weight": 300,
+     "tracking": -0.015,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 685,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "lines": 1,
+     "size": 50,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "Estética que respeita sua essência",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 50,
+      "vw": 6.5,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 685,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prazer, sou a Dra. Roselaine Ferreira!",
+      "words": 6,
+      "chars": 38,
+      "lines": 1,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1975,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+15",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2327,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "+5 mil",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2405,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "200 m²",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2538,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2020",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2616,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Antes e depois",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 56,
+      "vw": 7.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 2949,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Catálogo de procedimentos",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 56,
+      "vw": 7.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3745,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "De 40 m² a um Instituto de 200 m²",
+      "words": 9,
+      "chars": 33,
+      "lines": 1,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6192,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Perguntas frequentes",
+      "words": 2,
+      "chars": 20,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8066,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Agende sua avaliação",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 56,
+      "vw": 7.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8798,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.15,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      19,
+      20,
+      34,
+      44,
+      50,
+      56
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.2
+     },
+     "measureChars": 79,
+     "max": {
+      "size": 56,
+      "vw": 7.3,
+      "font": "Cormorant Garamond",
+      "text": "Antes e depois"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ee",
+     "bodyBgHsl": {
+      "h": 36,
+      "s": 0.17,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1c1712",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 0.22,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe7e0",
+       "top": 6112,
+       "hsl": {
+        "h": 38,
+        "s": 0.22,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#f3f1ee",
+       "top": 10041,
+       "hsl": {
+        "h": 36,
+        "s": 0.17,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#2b211a",
+       "share": 0.69
+      },
+      {
+       "color": "#5f5348",
+       "share": 0.16
+      },
+      {
+       "color": "#ece5da",
+       "share": 0.09
+      },
+      {
+       "color": "#7d6030",
+       "share": 0.04
+      },
+      {
+       "color": "#d8c19a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ebe7e0",
+      "hsl": {
+       "h": 38,
+       "s": 0.22,
+       "l": 0.9
+      },
+      "fg": "#2b211a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 19,
+     "inHero": 4,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Pular para o conteúdo",
+      "Menu",
+      "Agendar avaliação"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 14,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.29
+     },
+     {
+      "type": "img",
+      "ratio": 0.09
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 92,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond",
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10895,
+    "margins": {
+     "left": 38,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 962,
+      "words": 29,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 118,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "figure.sobre__foto.reveal",
+      "tag": "figure",
+      "top": 1082,
+      "height": 829,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 38,
+      "right": 38,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.sobre__texto",
+      "tag": "div",
+      "top": 1951,
+      "height": 878,
+      "words": 253,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "+15",
+       "size": 34,
+       "tag": "dd"
+      },
+      "left": 38,
+      "right": 57,
+      "textLeft": 38,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#resultados.ad",
+      "tag": "section",
+      "top": 2829,
+      "height": 796,
+      "words": 39,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Antes e depois",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 120,
+      "textLeft": 38,
+      "textRight": 287,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.proc__intro",
+      "tag": "div",
+      "top": 3745,
+      "height": 368,
+      "words": 48,
+      "media": 0,
+      "middle": 8,
+      "heading": null,
+      "left": 38,
+      "right": 147,
+      "textLeft": 38,
+      "textRight": 165,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.proc__lista",
+      "tag": "div",
+      "top": 4137,
+      "height": 1855,
+      "words": 112,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "Harmonização facial",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 58,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "figure.inst__f.inst__f--a",
+      "tag": "figure",
+      "top": 6423,
+      "height": 954,
+      "words": 1,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 660,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.inst__texto",
+      "tag": "div",
+      "top": 6192,
+      "height": 199,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 38,
+      "right": 237,
+      "textLeft": 38,
+      "textRight": 237,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#duvidas.faq",
+      "tag": "section",
+      "top": 7946,
+      "height": 756,
+      "words": 154,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Perguntas frequentes",
+       "size": 34,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 80,
+      "textLeft": 38,
+      "textRight": 80,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#agendamento.agenda",
+      "tag": "section",
+      "top": 8702,
+      "height": 1339,
+      "words": 60,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Agende sua avaliação",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 240,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.rodape",
+      "tag": "footer",
+      "top": 10041,
+      "height": 854,
+      "words": 52,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 38,
+      "right": 120,
+      "textLeft": 38,
+      "textRight": 120,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Estética que respeita sua essência",
+      "size": 50,
+      "top": 685,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 38,
+      "n": 23
+     },
+     {
+      "x": 56,
+      "n": 6
+     }
+    ],
+    "leftBlocks": 29,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.89,
+    0.66,
+    0.73,
+    0.74,
+    0.64,
+    0.63,
+    0.42,
+    1,
+    0.75,
+    0.89,
+    1,
+    0.33
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 8,
+    "transitions": 30,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 10058,
+     "screens": 11.9,
+     "words": 503,
+     "img": 54,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dra-sala-640.webp",
+      "clinica-recepcao-640.webp",
+      "dra-sorriso-640.webp",
+      "labios-antes.webp",
+      "labios-depois.webp",
+      "harmonizacao-facial.webp",
+      "preenchimento-labial.webp",
+      "rinomodelacao.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "chars": 34,
+     "lines": 2,
+     "size": 35.9,
+     "vw": 9.2,
+     "font": "Cormorant Garamond",
+     "weight": 300,
+     "tracking": -0.015,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 524,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Estética que respeita sua essência",
+     "words": 5,
+     "lines": 2,
+     "size": 35.9,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "Estética que respeita sua essência",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 35.9,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 524,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prazer, sou a Dra. Roselaine Ferreira!",
+      "words": 6,
+      "chars": 38,
+      "lines": 2,
+      "size": 33.5,
+      "vw": 8.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1477,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+15",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 1991,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "+5 mil",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2069,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "200 m²",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2202,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2020",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2280,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Antes e depois",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 42.9,
+      "vw": 11,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 2613,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Catálogo de procedimentos",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 42.9,
+      "vw": 11,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3663,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "De 40 m² a um Instituto de 200 m²",
+      "words": 9,
+      "chars": 33,
+      "lines": 2,
+      "size": 33.5,
+      "vw": 8.6,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5953,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Perguntas frequentes",
+      "words": 2,
+      "chars": 20,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7237,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Agende sua avaliação",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 42.9,
+      "vw": 11,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.015,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8033,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Montserrat",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.15,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      19,
+      20,
+      34,
+      36,
+      43
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Montserrat",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.2
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 42.9,
+      "vw": 11,
+      "font": "Cormorant Garamond",
+      "text": "Antes e depois"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ee",
+     "bodyBgHsl": {
+      "h": 36,
+      "s": 0.17,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1c1712",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 0.22,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe7e0",
+       "top": 5873,
+       "hsl": {
+        "h": 38,
+        "s": 0.22,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#2a221b",
+       "top": 8854,
+       "hsl": {
+        "h": 28,
+        "s": 0.22,
+        "l": 0.14
+       }
+      },
+      {
+       "color": "#f3f1ee",
+       "top": 9290,
+       "hsl": {
+        "h": 36,
+        "s": 0.17,
+        "l": 0.94
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#2b211a",
+       "share": 0.69
+      },
+      {
+       "color": "#5f5348",
+       "share": 0.16
+      },
+      {
+       "color": "#ece5da",
+       "share": 0.09
+      },
+      {
+       "color": "#7d6030",
+       "share": 0.04
+      },
+      {
+       "color": "#d8c19a",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ebe7e0",
+      "hsl": {
+       "h": 38,
+       "s": 0.22,
+       "l": 0.9
+      },
+      "fg": "#2b211a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 19,
+     "inHero": 4,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Pular para o conteúdo",
+      "Menu",
+      "Agendar avaliação"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.28
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 92,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond",
+     "montserrat"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 10058,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 897,
+      "words": 29,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "figure.sobre__foto.reveal",
+      "tag": "figure",
+      "top": 1017,
+      "height": 420,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.sobre__texto",
+      "tag": "div",
+      "top": 1477,
+      "height": 1016,
+      "words": 159,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "+15",
+       "size": 34,
+       "tag": "dd"
+      },
+      "left": 20,
+      "right": 23,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#resultados.ad",
+      "tag": "section",
+      "top": 2493,
+      "height": 1050,
+      "words": 39,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Antes e depois",
+       "size": 43,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 22,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.proc__intro",
+      "tag": "div",
+      "top": 3663,
+      "height": 478,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.proc__lista",
+      "tag": "div",
+      "top": 4165,
+      "height": 1588,
+      "words": 112,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "Harmonização facial",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#instituto.inst",
+      "tag": "section",
+      "top": 5873,
+      "height": 1244,
+      "words": 45,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "De 40 m² a um Instituto de 200 m²",
+       "size": 34,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#duvidas.faq",
+      "tag": "section",
+      "top": 7117,
+      "height": 820,
+      "words": 154,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Perguntas frequentes",
+       "size": 34,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 39,
+      "textLeft": 20,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.agenda__texto",
+      "tag": "div",
+      "top": 8033,
+      "height": 774,
+      "words": 57,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 36,
+      "textLeft": 20,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.agenda__mapa.reveal",
+      "tag": "div",
+      "top": 8854,
+      "height": 340,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.rodape",
+      "tag": "footer",
+      "top": 9290,
+      "height": 768,
+      "words": 52,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 45,
+      "textLeft": 20,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Estética que respeita sua essência",
+      "size": 36,
+      "top": 524,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 24
+     },
+     {
+      "x": 38,
+      "n": 6
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f3f1ee, section #ebe7e0, section #f3f1ee).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\rspit\\Desktop\\TRABALHO\\dra roselaine\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

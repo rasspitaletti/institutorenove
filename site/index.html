@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instituto Renove | Dra. Roselaine Ferreira · Harmonização Orofacial e Rejuvenescimento Facial</title>
+  <meta name="description" content="Instituto Renove, da Dra. Roselaine Ferreira, biomédica esteta (CRBM 44.228): harmonização orofacial e rejuvenescimento facial com atendimento humanizado na Zona Sul de São Paulo.">
+  <meta name="theme-color" content="#F5F1EA">
+  <meta property="og:title" content="Instituto Renove | Dra. Roselaine Ferreira">
+  <meta property="og:description" content="Harmonização orofacial e rejuvenescimento facial na Zona Sul de São Paulo.">
+  <meta property="og:image" content="img/dra-sala-1200.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/dra-sala-640.webp" imagesrcset="img/dra-sala-640.webp 640w, img/dra-sala-1200.webp 1200w" imagesizes="(min-width: 900px) 42vw, 78vw">
+  <link rel="stylesheet" href="styles.css?v=20261208c">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MedicalBusiness", "HealthAndBeautyBusiness"],
+    "name": "Instituto Renove",
+    "description": "Harmonização orofacial e rejuvenescimento facial com a Dra. Roselaine Ferreira, biomédica esteta (CRBM 44.228), no Capão Redondo, Zona Sul de São Paulo.",
+    "image": "img/dra-sala-1200.jpg",
+    "logo": "img/logo-horizontal.webp",
+    "telephone": "+55-11-97054-7124",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Estrada de Itapecerica, 6740",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "05858-005",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Zona Sul de São Paulo",
+    "paymentAccepted": "PIX, cartão de crédito",
+    "sameAs": ["https://www.instagram.com/draroselaineferreia/"],
+    "founder": {
+      "@type": "Person",
+      "name": "Roselaine Ferreira",
+      "jobTitle": "Biomédica Esteta, Fundadora e CEO do Instituto Renove",
+      "identifier": "CRBM 44.228"
+    }
+  }
+  </script>
+  <script>
+    // js liga as entradas; intro mostra a abertura com a logo uma vez por visita, exceto para quem reduz movimento
+    (function (c) { c.add("js"); try { if (!sessionStorage.getItem("abertura") && !matchMedia("(prefers-reduced-motion: reduce)").matches) { c.add("intro"); sessionStorage.setItem("abertura", "1"); } } catch (e) {} })(document.documentElement.classList);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="abertura" aria-hidden="true">
+    <img src="img/logo-abertura.webp" width="480" height="418" alt="">
+    <span class="abertura__linha"></span>
+  </div>
+
+  <header class="nav" id="topo">
+    <a class="nav__logo" href="#topo" aria-label="Instituto Renove, início">
+      <img src="img/logo-horizontal.webp" alt="Instituto Renove · Estética Avançada" width="720" height="286">
+    </a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav__menu" id="menu" aria-label="Principal">
+      <a href="#dra">A Dra. Roselaine</a>
+      <a href="#resultados">Antes e depois</a>
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#instituto">O Instituto</a>
+      <a href="#agendamento">Contato</a>
+      <a class="btn btn--dark nav__cta" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Agendar avaliação</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- Abertura -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__fotos">
+        <figure class="hero__big reveal">
+          <img src="img/dra-sala-640.webp" srcset="img/dra-sala-640.webp 640w, img/dra-sala-1200.webp 1200w" sizes="(min-width: 900px) 42vw, 78vw" width="1200" height="1476" alt="Dra. Roselaine Ferreira sentada em poltrona clara, vestida de branco" fetchpriority="high">
+        </figure>
+        <figure class="hero__small reveal">
+          <img src="img/clinica-recepcao-640.webp" srcset="img/clinica-recepcao-640.webp 640w, img/clinica-recepcao-1100.webp 1100w" sizes="(min-width: 900px) 16vw, 36vw" width="1086" height="1448" alt="Recepção do Instituto Renove com a logo iluminada">
+        </figure>
+      </div>
+      <div class="hero__text">
+        <h1 id="hero-titulo" class="reveal">Estética que respeita sua essência</h1>
+        <p class="hero__lead reveal">Harmonização orofacial e rejuvenescimento facial com a Dra. Roselaine Ferreira, no Capão Redondo, Zona Sul de São Paulo.</p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--dark" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Agendar avaliação</a>
+          <a class="link link--tinta" href="#dra">Conheça a Dra. Roselaine</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destaques -->
+    <ul class="destaques" aria-label="Destaques do atendimento">
+      <li class="reveal"><strong>Avaliação personalizada</strong><span>Indicação e número de sessões definidos para você</span></li>
+      <li class="reveal"><strong>Até 8x no cartão</strong><span>Ou à vista no PIX</span></li>
+      <li class="reveal"><strong>Sinal descontado</strong><span>R$ 100,00 abatidos do valor do procedimento</span></li>
+      <li class="reveal"><strong>200&nbsp;m² na Zona Sul</strong><span>Capão Redondo, São Paulo</span></li>
+    </ul>
+
+    <!-- Sobre a Dra. Roselaine -->
+    <section class="sobre" id="dra" aria-labelledby="dra-titulo">
+      <figure class="sobre__foto reveal">
+        <img src="img/dra-azul-640.webp" srcset="img/dra-azul-640.webp 640w, img/dra-azul-1000.webp 1000w" sizes="(min-width: 900px) 40vw, 100vw" width="1000" height="1245" alt="Dra. Roselaine Ferreira sentada, de blusa azul-clara com laço" loading="lazy" decoding="async">
+      </figure>
+      <div class="sobre__texto">
+        <h2 id="dra-titulo" class="reveal">Prazer, sou a Dra. Roselaine Ferreira!</h2>
+        <p class="sobre__sub reveal">Uma história de coragem, transformação e propósito.</p>
+        <div class="bio reveal">
+          <p>Antes de ser biomédica, empresária e fundadora do Instituto Renove, sou mulher, esposa, mãe de duas filhas e alguém que sempre acreditou que nunca é tarde para transformar a própria história.</p>
+          <div class="bio__corpo" id="historia">
+              <p>Minha trajetória na área da beleza começou em 2009, quando decidi deixar meu emprego formal para estar mais presente na criação da minha filha. Comecei trabalhando como manicure, atendendo em casa, com poucos recursos, mas com muitos sonhos e uma enorme vontade de crescer.</p>
+              <p>Com dedicação, fui conquistando minhas clientes, investindo em conhecimento e ampliando meus atendimentos, até conquistar meu próprio salão de beleza. Mas eu sentia que poderia ir além.</p>
+              <p>Aos 36 anos, tomei uma das decisões mais importantes da minha vida: ingressar na faculdade de Biomedicina. Entre a maternidade, o empreendedorismo e os estudos, enfrentei desafios, fiz renúncias e descobri que nossos sonhos não precisam ter prazo de validade.</p>
+              <p>Em 2020, em meio à pandemia, transformei meu salão em uma clínica de estética. O que começou em um espaço de aproximadamente 40 m² cresceu e se tornou uma estrutura de 200 m², concretizando meu sonho de oferecer um atendimento de alto padrão na Zona Sul de São Paulo.</p>
+              <p>Assim nasceu o Instituto Renove.</p>
+              <p>Ao longo de mais de 15 anos de atuação e mais de 5 mil procedimentos realizados, compreendi que meu trabalho vai muito além da estética. É sobre devolver autoestima, despertar confiança e ajudar pessoas a se reconectarem com a sua melhor versão, respeitando sua essência e individualidade.</p>
+              <p>Hoje, sou biomédica esteta, especialista em Harmonização Orofacial e Rejuvenescimento Facial, empresária, mentora e palestrante. Sigo investindo em conhecimento, ciência e tecnologia, porque acredito que a verdadeira beleza começa no cuidado de dentro para fora.</p>
+              <p>O Instituto Renove é a materialização da minha história e do meu propósito: integrar saúde, estética e bem-estar, oferecendo um atendimento humanizado, seguro, personalizado e acolhedor.</p>
+              <p>Mais do que transformar aparências, quero transformar experiências e histórias.</p>
+              <p>Porque renovar-se não é deixar de ser quem você é, mas redescobrir o melhor de si.</p>
+              <p>Seja bem-vindo ao Instituto Renove. É um prazer fazer parte da sua história!</p>
+          </div>
+        </div>
+
+        <div class="numeros reveal">
+          <dl class="numeros__grupo" aria-label="Trajetória da Dra. Roselaine">
+            <div><dt>Anos de atuação da Dra. Roselaine</dt><dd>+15</dd></div>
+            <div><dt>Procedimentos realizados pela Dra.</dt><dd>+5 mil</dd></div>
+          </dl>
+          <dl class="numeros__grupo" aria-label="Instituto Renove">
+            <div><dt>De estrutura no Instituto Renove</dt><dd>200 m²</dd></div>
+            <div><dt>Ano de fundação do Instituto</dt><dd>2020</dd></div>
+          </dl>
+        </div>
+
+        <p class="assinatura reveal">
+          <strong>Dra. Roselaine Ferreira</strong>
+          <span>Fundadora e CEO do Instituto Renove</span>
+          <span>Biomédica Esteta | CRBM 44.228</span>
+        </p>
+      </div>
+    </section>
+
+
+    <!-- Antes e depois -->
+    <section class="ad" id="resultados" aria-labelledby="ad-titulo">
+      <div class="ad__texto">
+        <h2 id="ad-titulo" class="reveal">Antes e depois</h2>
+        <p class="reveal">Resultados reais de pacientes atendidas no Instituto Renove. Arraste a linha sobre a foto para comparar.</p>
+        <ul class="ad__casos reveal" aria-label="Escolha um caso">
+          <li><button type="button" aria-pressed="true" data-caso="labios" data-titulo="Preenchimento labial"><img src="img/ad/labios-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Preenchimento labial</strong>Volume e contorno dos lábios</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="nariz" data-titulo="Rinomodelação"><img src="img/ad/nariz-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Rinomodelação</strong>Perfil do nariz, sem cirurgia</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="bigode-chines" data-titulo="Bigode chinês"><img src="img/ad/bigode-chines-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Bigode chinês</strong>Sulco nasolabial suavizado</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="olheiras" data-titulo="Região das olheiras"><img src="img/ad/olheiras-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Região das olheiras</strong>Área abaixo dos olhos</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="rugas-olhos" data-titulo="Linhas ao redor dos olhos"><img src="img/ad/rugas-olhos-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Linhas ao redor dos olhos</strong>Rugas da região dos olhos</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="harmonizacao" data-titulo="Harmonização facial"><img src="img/ad/harmonizacao-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Harmonização facial</strong>Contorno do perfil</span></button></li>
+          <li><button type="button" aria-pressed="false" data-caso="labios-2" data-titulo="Preenchimento labial"><img src="img/ad/labios-2-depois.webp" width="900" height="900" alt="" loading="lazy"><span><strong>Preenchimento labial</strong>Contorno e hidratação dos lábios</span></button></li>
+        </ul>
+        <p class="ad__aviso">Resultados variam de pessoa para pessoa. A indicação de cada procedimento depende de avaliação.</p>
+      </div>
+      <figure class="ad__palco reveal" aria-label="Comparação de antes e depois">
+        <div class="ad__comp" style="--pos: 50%">
+          <img class="ad__antes" src="img/ad/labios-antes.webp" width="900" height="1356" alt="Antes: Preenchimento labial" loading="lazy" decoding="async">
+          <img class="ad__depois" src="img/ad/labios-depois.webp" width="900" height="1356" alt="Depois: Preenchimento labial" loading="lazy" decoding="async">
+          <span class="ad__rotulo ad__rotulo--antes" aria-hidden="true">Antes</span>
+          <span class="ad__rotulo ad__rotulo--depois" aria-hidden="true">Depois</span>
+          <span class="ad__linha" aria-hidden="true"></span>
+          <input class="ad__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+        </div>
+        <figcaption class="ad__legenda">Preenchimento labial</figcaption>
+      </figure>
+    </section>
+
+    <!-- Procedimentos -->
+    <section class="proc" id="procedimentos" aria-labelledby="proc-titulo">
+      <div class="proc__intro">
+        <h2 id="proc-titulo" class="reveal">Catálogo de procedimentos</h2>
+        <p class="reveal">A especialidade da Dra. Roselaine é a Harmonização Orofacial e o Rejuvenescimento Facial. Todo tratamento começa por uma avaliação personalizada, que define a indicação e o número de sessões.</p>
+        <div class="filtros" role="group" aria-label="Filtrar procedimentos por objetivo">
+          <button type="button" aria-pressed="true" data-filtro="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-filtro="harmonizacao">Harmonização orofacial</button>
+          <button type="button" aria-pressed="false" data-filtro="rejuvenescimento">Rejuvenescimento facial</button>
+          <button type="button" aria-pressed="false" data-filtro="pele">Pele</button>
+          <button type="button" aria-pressed="false" data-filtro="olhar">Olhar e lábios</button>
+          <button type="button" aria-pressed="false" data-filtro="corpo">Corpo e bem-estar</button>
+        </div>
+        <p class="filtros__contagem" aria-live="polite"></p>
+      </div>
+
+      <div class="proc__lista">
+        <ul class="itens">
+          <li data-cat="harmonizacao">
+            <img src="img/proc/harmonizacao-facial.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Harmonização facial</h3>
+            <p>Valoriza os traços naturais e traz equilíbrio e leveza ao rosto, sem exageros.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Harmonização facial">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/preenchimento-labial.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Preenchimento labial</h3>
+            <p>Volume, contorno e hidratação para realçar os lábios de forma natural.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Preenchimento labial">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/rinomodelacao.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Rinomodelação</h3>
+            <p>Harmoniza o nariz com ácido hialurônico, sem cirurgia: correção sutil e resultado imediato.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Rinomodelação">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/mandibula-queixo.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Mandíbula e queixo</h3>
+            <p>Define o contorno facial e traz mais harmonia ao perfil.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Mandíbula e queixo">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/preenchimento-malar.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Preenchimento malar</h3>
+            <p>Valoriza o volume da região superior da face e eleva a expressão.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Preenchimento malar">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/bigode-chines.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Bigode chinês</h3>
+            <p>Suaviza os sulcos nas laterais do nariz.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Bigode chinês">Agendar avaliação</a>
+          </li>
+          <li data-cat="harmonizacao">
+            <img src="img/proc/sorriso-harmonico.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Sorriso harmônico</h3>
+            <p>Toxina botulínica para corrigir a exposição excessiva da gengiva ao sorrir.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Sorriso harmônico">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/rugas-expressao.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Rugas de expressão</h3>
+            <p>Toxina botulínica para suavizar linhas da testa, dos olhos e entre as sobrancelhas.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Rugas de expressão">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/protocolo-rejuvenescimento.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Protocolo de rejuvenescimento</h3>
+            <p>Combina tecnologias e técnicas para estimular colágeno, dar firmeza e devolver o viço da pele.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Protocolo de rejuvenescimento">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/bioestimulador.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Bioestimulador de colágeno</h3>
+            <p>Melhora firmeza, textura e sustentação do rosto, do pescoço e do corpo.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Bioestimulador de colágeno">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/skinbooster.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Skinbooster</h3>
+            <p>Hidratação profunda com ácido hialurônico para peles cansadas, ressecadas ou sem viço.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Skinbooster">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/fios-pdo.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Fios de sustentação (PDO)</h3>
+            <p>Efeito lifting imediato e estímulo de colágeno, sem cortes.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Fios de sustentação (PDO)">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/radiofrequencia.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Radiofrequência</h3>
+            <p>Estimula o colágeno e reduz a flacidez de forma não invasiva.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Radiofrequência">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/endolaser-papada.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Endolaser de papada</h3>
+            <p>Reduz a gordura localizada e a flacidez, deixando o contorno do rosto mais definido.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Endolaser de papada">Agendar avaliação</a>
+          </li>
+          <li data-cat="rejuvenescimento">
+            <img src="img/proc/lipo-enzimas-papada.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Lipo enzimas de papada</h3>
+            <p>Reduz o volume e define o contorno inferior do rosto.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Lipo enzimas de papada">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/laser-co2.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Laser CO2</h3>
+            <p>Renovação da pele para suavizar linhas, manchas e cicatrizes.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Laser CO2">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/microagulhamento.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Microagulhamento</h3>
+            <p>Renovação celular para manchas, textura e cicatrizes de acne.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Microagulhamento">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/peeling-mar-morto.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Peeling do Mar Morto</h3>
+            <p>Peeling químico com ativos potentes para clarear e rejuvenescer a pele.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Peeling do Mar Morto">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/peeling-hollywood.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Peeling de Hollywood</h3>
+            <p>Clareia manchas, reduz poros e melhora a textura da pele.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Peeling de Hollywood">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/limpeza-de-pele.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Limpeza de pele</h3>
+            <p>Remove impurezas, controla a oleosidade e previne a acne.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Limpeza de pele">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/vasinhos.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Secagem de vasinhos</h3>
+            <p>Reduz e suaviza vasinhos aparentes para uma pele mais uniforme.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Secagem de vasinhos">Agendar avaliação</a>
+          </li>
+          <li data-cat="pele">
+            <img src="img/proc/depilacao-laser.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Depilação a laser</h3>
+            <p>Feminina e masculina, com resultados duradouros.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Depilação a laser">Agendar avaliação</a>
+          </li>
+          <li data-cat="olhar">
+            <img src="img/proc/sobrancelha.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Design de sobrancelha</h3>
+            <p>Desenho sob medida para valorizar o olhar.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Design de sobrancelha">Agendar avaliação</a>
+          </li>
+          <li data-cat="olhar">
+            <img src="img/proc/brow-lamination.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Brow lamination</h3>
+            <p>Sobrancelhas mais alinhadas, volumosas e definidas.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Brow lamination">Agendar avaliação</a>
+          </li>
+          <li data-cat="olhar">
+            <img src="img/proc/lash-lift.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Lash lift</h3>
+            <p>Cílios curvados, alongados e naturais, sem máscara todos os dias.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Lash lift">Agendar avaliação</a>
+          </li>
+          <li data-cat="olhar">
+            <img src="img/proc/hidragloss.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Hidragloss</h3>
+            <p>Lábios hidratados, macios e com brilho natural.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Hidragloss">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/endolaser-gordura.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Endolaser de gordura localizada</h3>
+            <p>Reduz gordura localizada e flacidez no rosto e no corpo.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Endolaser de gordura localizada">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/lipo-enzimas.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Lipo enzimas</h3>
+            <p>Tratamento pontual para afinar e modelar rosto ou corpo.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Lipo enzimas">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/criolipolise.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Criolipólise</h3>
+            <p>Reduz gordura localizada de forma segura e sem cirurgia.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Criolipólise">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/celulite.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Tratamento de celulite</h3>
+            <p>Reduz a aparência da celulite e deixa a pele mais firme e uniforme.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Tratamento de celulite">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/estrias.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Tratamento de estrias</h3>
+            <p>Mais uniformidade e firmeza para a pele.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Tratamento de estrias">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/drenagens.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Drenagens</h3>
+            <p>Linfática, para reduzir o inchaço, e modeladora, para definir o contorno.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Drenagens">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/drenagem-pos.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Drenagem pós-operatória</h3>
+            <p>Reduz o inchaço e ajuda na recuperação após cirurgias.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Drenagem pós-operatória">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/massagens.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Massagens</h3>
+            <p>Detox e modeladora.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Massagens">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/ventosaterapia.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Ventosaterapia</h3>
+            <p>Relaxa a musculatura, melhora a circulação e alivia dores.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Ventosaterapia">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/head-spa.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Head Spa Diamond e Gold</h3>
+            <p>Limpeza e cuidado do couro cabeludo em um momento de relaxamento.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Head Spa Diamond e Gold">Agendar avaliação</a>
+          </li>
+          <li data-cat="corpo">
+            <img src="img/proc/intradermoterapia.webp" width="600" height="450" alt="" loading="lazy">
+            <h3>Intradermoterapia capilar</h3>
+            <p>Fortalece a raiz e estimula o crescimento dos fios.</p>
+            <a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação: Intradermoterapia capilar">Agendar avaliação</a>
+          </li>
+        </ul>
+        <button class="btn btn--line ver-mais" type="button" aria-expanded="false" hidden>Ver mais procedimentos</button>
+        <a class="btn btn--dark" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Agendar avaliação</a>
+      </div>
+    </section>
+
+    <!-- O Instituto -->
+    <section class="inst" id="instituto" aria-labelledby="inst-titulo">
+      <figure class="inst__f inst__f--a reveal">
+        <img src="img/clinica-recepcao-640.webp" srcset="img/clinica-recepcao-640.webp 640w, img/clinica-recepcao-1100.webp 1100w" sizes="(min-width: 900px) 30vw, 62vw" width="1086" height="1448" alt="Recepção do Instituto Renove com a logo iluminada, balcão branco e poltronas pretas" loading="lazy">
+        <figcaption>Recepção</figcaption>
+      </figure>
+      <figure class="inst__f inst__f--b reveal">
+        <img src="img/clinica-sala-espera-640.webp" srcset="img/clinica-sala-espera-640.webp 640w, img/clinica-sala-espera-1100.webp 1100w" sizes="(min-width: 900px) 20vw, 44vw" width="1100" height="1467" alt="Corredor de espera com sofá, mesa de café e nicho iluminado" loading="lazy">
+        <figcaption>Espera</figcaption>
+      </figure>
+      <div class="inst__texto">
+        <h2 id="inst-titulo" class="reveal">De 40&nbsp;m² a um Instituto de 200&nbsp;m²</h2>
+        <p class="reveal">Em 2020, o salão virou clínica de estética. Hoje são 200 m² de estrutura na Zona Sul de São Paulo, pensados para um atendimento de alto padrão, acolhedor e seguro.</p>
+        <a class="link reveal" href="#agendamento">Agende uma visita</a>
+      </div>
+      <figure class="inst__f inst__f--c reveal">
+        <img src="img/clinica-atendimento-640.webp" srcset="img/clinica-atendimento-640.webp 640w, img/clinica-atendimento-1100.webp 1100w" sizes="(min-width: 900px) 22vw, 48vw" width="1100" height="1467" alt="Ambiente interno do Instituto com sofá rosa, espelho e bancada" loading="lazy">
+        <figcaption>Ambiente interno</figcaption>
+      </figure>
+    </section>
+
+
+    <!-- Como funciona -->
+    <section class="passos" id="como-funciona" aria-labelledby="passos-titulo">
+      <h2 id="passos-titulo" class="reveal">Como funciona o seu atendimento</h2>
+      <ol class="passos__lista">
+        <li class="reveal"><span class="passos__n" aria-hidden="true">01</span><h3>Fale com a equipe</h3><p>Chame no WhatsApp e escolha o melhor horário para você.</p></li>
+        <li class="reveal"><span class="passos__n" aria-hidden="true">02</span><h3>Reserve o horário</h3><p>O horário é confirmado com um sinal de R$&nbsp;100,00, descontado do valor do procedimento.</p></li>
+        <li class="reveal"><span class="passos__n" aria-hidden="true">03</span><h3>Avaliação personalizada</h3><p>A Dra. Roselaine considera seus traços, sua pele e seus objetivos e indica o tratamento e o número de sessões.</p></li>
+        <li class="reveal"><span class="passos__n" aria-hidden="true">04</span><h3>Seu procedimento</h3><p>Realizado pela Dra. no Instituto Renove, com pagamento em até 8x no cartão ou à vista no PIX.</p></li>
+      </ol>
+      <a class="btn btn--dark passos__cta reveal" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Começar pelo WhatsApp</a>
+    </section>
+
+    <!-- Perguntas frequentes -->
+    <section class="faq" id="duvidas" aria-labelledby="faq-titulo">
+      <div class="faq__lado">
+        <h2 id="faq-titulo" class="reveal">Perguntas frequentes</h2>
+        <figure class="faq__foto reveal">
+          <img src="img/faq-labios-640.webp" width="516" height="645" alt="Close de lábios naturais com tecido claro" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="faq__lista reveal">
+        <details><summary>Como faço para agendar?</summary><p>Envie uma mensagem pelo WhatsApp. A equipe apresenta os horários disponíveis e confirma o seu atendimento.</p></details>
+        <details><summary>Preciso pagar algo para reservar o horário?</summary><p>Sim. O horário é confirmado com um sinal de R$ 100,00, que é descontado do valor do procedimento.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>O sinal pode ser pago por PIX ou link de cartão. O procedimento pode ser pago em até 8x no cartão ou à vista no PIX.</p></details>
+        <details><summary>Quem realiza os procedimentos?</summary><p>A Dra. Roselaine Ferreira, biomédica esteta (CRBM 44.228), especialista em Harmonização Orofacial e Rejuvenescimento Facial.</p></details>
+        <details><summary>Como sei qual procedimento é indicado para mim?</summary><p>Todo tratamento começa por uma avaliação personalizada, que considera seus traços, sua pele e seus objetivos, e define a indicação e o número de sessões.</p></details>
+        <details><summary>Onde fica o Instituto?</summary><p>Na Estrada de Itapecerica, 6740, Capão Redondo, Zona Sul de São Paulo. O mapa está logo abaixo.</p></details>
+      </div>
+    </section>
+
+    <!-- Agendamento e contato -->
+    <section class="agenda" id="agendamento" aria-labelledby="agenda-titulo">
+      <div class="agenda__texto">
+        <h2 id="agenda-titulo" class="reveal">Agende sua avaliação</h2>
+        <p class="agenda__lead reveal">Envie uma mensagem pelo WhatsApp e escolha o melhor horário com a nossa equipe.</p>
+        <dl class="agenda__info reveal">
+          <div><dt>Confirmação</dt><dd>Sinal de R$ 100,00, descontado do valor do procedimento.</dd></div>
+          <div><dt>Pagamento</dt><dd>Até 8x no cartão ou à vista no PIX.</dd></div>
+          <div><dt>Endereço</dt><dd>Estrada de Itapecerica, 6740<br>Capão Redondo, São Paulo, SP<br>CEP 05858-005</dd></div>
+          <div><dt>Telefone</dt><dd><a href="tel:+5511970547124">(11) 97054-7124</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/draroselaineferreia/" target="_blank" rel="noopener">@draroselaineferreia</a></dd></div>
+          <!-- CONFIRMAR: endereço e telefone vêm de listagem pública (Fresha); Instagram vem de post do Drive. Horário de atendimento não informado. -->
+        </dl>
+        <div class="agenda__acoes reveal">
+          <a class="btn btn--gold" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a class="link link--light" href="https://www.google.com/maps/dir/?api=1&amp;destination=Estrada+de+Itapecerica%2C+6740%2C+Capao+Redondo%2C+Sao+Paulo+-+SP%2C+05858-005" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+      <div class="agenda__mapa reveal">
+        <iframe title="Mapa: Instituto Renove, Estrada de Itapecerica, 6740, Capão Redondo, São Paulo" src="https://www.google.com/maps?q=Estrada+de+Itapecerica,+6740,+Capao+Redondo,+Sao+Paulo+-+SP,+05858-005&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="proc-janela" aria-labelledby="janela-titulo">
+    <div class="proc-janela__caixa">
+      <img class="proc-janela__img" src="img/proc/harmonizacao-facial.webp" alt="" width="600" height="450">
+      <div class="proc-janela__texto">
+        <p class="proc-janela__cat"></p>
+        <h2 id="janela-titulo"></h2>
+        <p class="proc-janela__desc"></p>
+        <p class="proc-janela__nota">Indicação, número de sessões e valores são definidos na avaliação personalizada com a Dra. Roselaine.</p>
+        <div class="proc-janela__acoes">
+          <a class="btn btn--dark proc-janela__agendar" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">Agendar avaliação</a>
+          <button class="btn btn--line" type="button" data-fechar>Fechar</button>
+        </div>
+        <div class="proc-janela__nav">
+          <button type="button" data-ir="-1" aria-label="Procedimento anterior">← Anterior</button>
+          <button type="button" data-ir="1" aria-label="Próximo procedimento">Próximo →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <img class="rodape__logo" src="img/logo-horizontal.webp" alt="Instituto Renove · Estética Avançada" width="720" height="286" loading="lazy">
+    <div class="rodape__cols">
+      <p><strong>Dra. Roselaine Ferreira</strong><br>Fundadora e CEO do Instituto Renove<br>Biomédica Esteta | CRBM 44.228</p>
+      <p>Estrada de Itapecerica, 6740<br>Capão Redondo, São Paulo, SP<br>CEP 05858-005</p>
+      <p><a href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener">WhatsApp</a><br><a href="tel:+5511970547124">(11) 97054-7124</a><br><a href="https://www.instagram.com/draroselaineferreia/" target="_blank" rel="noopener">Instagram</a><br><a href="#topo">Voltar ao topo</a></p>
+    </div>
+    <p class="rodape__fim">© 2026 Instituto Renove. Resultados variam de pessoa para pessoa; a indicação de cada procedimento depende de avaliação.</p>
+    <p class="rodape__lgpd">Este site não usa cookies próprios nem coleta dados por formulário. O mapa (Google) e o WhatsApp seguem as políticas de privacidade desses serviços. <a href="privacidade.html">Política de privacidade</a></p>
+  </footer>
+
+  <a class="wa" href="https://wa.me/message/WSI2UB7X7IRQA1" target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5l-.8-.4z"/></svg>
+  </a>
+
+  <script src="main.js?v=20261208b" defer></script>
+</body>
+</html>
