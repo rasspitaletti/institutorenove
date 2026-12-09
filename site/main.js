@@ -157,7 +157,7 @@ if (janela && janela.showModal) {
     janela.querySelector('.proc-janela__cat').textContent = nomes[li.dataset.cat] || '';
     janela.querySelector('h2').textContent = titulo;
     janela.querySelector('.proc-janela__desc').textContent = li.querySelector('p').textContent;
-    janela.querySelector('.proc-janela__agendar').setAttribute('aria-label', `Agendar avaliação: ${titulo}`);
+    janela.querySelector('.proc-janela__agendar').setAttribute('aria-label', `Agendar consulta: ${titulo}`);
   };
   itens.forEach((li) => {
     const b = document.createElement('button');
