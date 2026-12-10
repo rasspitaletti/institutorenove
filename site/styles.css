@@ -225,15 +225,8 @@ a { color: inherit; }
 .harm__intro { margin-top: 24px; max-width: 52ch; }
 .harm__cat { margin-top: 56px; font-family: var(--serif); font-size: var(--s-l); font-weight: 400; color: var(--bronze); }
 .harm__lista { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-.harm__lista img, .harm__par img { display: block; width: 100%; height: auto; background: var(--surface); }
-.harm__par { margin: 20px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; max-width: 1000px; }
-.harm__par div { position: relative; }
-.harm__rotulo {
-  position: absolute; top: 12px; left: 12px; padding: 5px 14px; border-radius: 999px;
-  background: var(--bronze); color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
-}
+.harm__lista img { display: block; width: 100%; height: auto; background: var(--surface); }
 @media (max-width: 899px) { .harm__lista { grid-template-columns: 1fr; } }
-@media (max-width: 520px) { .harm__rotulo { top: 8px; left: 8px; padding: 4px 10px; font-size: 12px; } }
 
 /* Perguntas frequentes */
 .faq { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; padding: var(--gap) var(--m); }
