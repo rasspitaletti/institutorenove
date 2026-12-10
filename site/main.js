@@ -102,6 +102,7 @@ if (comp) {
         antes.src = novoA.src; depois.src = novoD.src;
         antes.alt = `Antes: ${titulo}`; depois.alt = `Depois: ${titulo}`;
         legenda.textContent = titulo;
+        comp.style.aspectRatio = b.dataset.proporcao || ''; // casos em paisagem (ex.: glúteo)
         comp.classList.remove('trocando');
         varrer();
       });

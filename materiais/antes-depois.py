@@ -57,3 +57,15 @@ im = Image.open('materiais/originais/drive/IMG-20261208-WA0003.jpg').convert('RG
 for nome, box in (('antes', (0, 497, 291, 780)), ('depois', (297, 497, 589, 780))):
     c = im.crop(box); c = c.resize((640, int(c.height * 640 / c.width)), Image.LANCZOS)
     c.filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=2)).save(f'site/img/ad/barriga-{nome}.webp', quality=82, method=6)
+
+# Harmonização (casos marcados pela Dra. nos prints de 09/12/2026). Montagens prontas da clínica:
+# recorte de cada foto abaixo da etiqueta ANTES/DEPOIS (o site põe as suas), em 4:5.
+D = O + 'drive/'
+for n, f, l, r in [('harm-facial-1', '04A7BACD-CB05-4D3F-B8DC-44CC4C708E87.png', (0, 150, 538, 822), (548, 150, 1086, 822)),
+                   ('harm-facial-2', '8E682695-365C-42D8-833E-40A389BC81EA.png', (0, 140, 538, 812), (548, 140, 1086, 812)),
+                   ('harm-facial-3', '8B529413-6126-4B57-8AF8-B5FD54F7481B.png', (22, 255, 535, 896), (553, 255, 1066, 896)),
+                   ('harm-facial-4', '43688D96-716C-4BA8-8BD7-9AAB7703DBF5.png', (18, 250, 532, 893), (558, 250, 1068, 893))]:
+    im = Image.open(D + f).convert('RGB'); a, b = im.crop(l), im.crop(r); print(n); b = align(a, b); save(a, b, n)
+# glúteo: original empilhado; ordem confirmada: baixo (biquíni) = antes, cima (curativos) = depois
+g = Image.open(D + '5e1a0bf1-bd67-4f02-9b52-d063f9e79dff.jpg').convert('RGB'); assert g.size == (960, 1280)
+a, b = g.crop((0, 640, 960, 1280)), g.crop((0, 0, 960, 640)); print('harm-glutea'); b = align(a, b); save(a, b, 'harm-glutea', 3/2)  # paisagem: o site muda a proporção do comparador (data-proporcao)

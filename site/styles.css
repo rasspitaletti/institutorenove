@@ -223,14 +223,6 @@ a { color: inherit; }
 .ad__range:focus-visible + * , .ad__comp:focus-within .ad__linha::after { outline: 2px solid var(--gold); outline-offset: 2px; }
 .ad__legenda { margin-top: 12px; font-size: var(--s-s); color: var(--muted); }
 
-/* Harmonização: antes e depois (montagens prontas da clínica) */
-.harm { padding: var(--gap) var(--m) 0; }
-.harm h2 { font-size: var(--s-xl); line-height: 1; font-weight: 300; }
-.harm__intro { margin-top: 24px; max-width: 52ch; }
-.harm__cat { margin-top: 56px; font-family: var(--serif); font-size: var(--s-l); font-weight: 400; color: var(--bronze); }
-.harm__lista { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-.harm__lista img { display: block; width: 100%; height: auto; background: var(--surface); }
-@media (max-width: 899px) { .harm__lista { grid-template-columns: 1fr; } }
 
 /* Perguntas frequentes */
 .faq { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; padding: var(--gap) var(--m); }
