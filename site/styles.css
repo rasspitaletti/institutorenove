@@ -242,7 +242,10 @@ a { color: inherit; }
 @media (max-width: 899px) {
   .coleta { display: block; }
   .coleta__fotos { position: static; grid-template-columns: 1fr; margin-top: 32px; }
+  .coleta__info { padding: 20px; }
+  .coleta__acoes { display: grid; grid-template-columns: 1fr; }
 }
+.coleta__site { margin-top: 20px; }
 
 /* Perguntas frequentes */
 .faq { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; padding: var(--gap) var(--m); }
