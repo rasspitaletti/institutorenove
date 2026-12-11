@@ -224,6 +224,26 @@ a { color: inherit; }
 .ad__legenda { margin-top: 12px; font-size: var(--s-s); color: var(--muted); }
 
 
+/* Ponto de coleta */
+.coleta {
+  display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; align-items: start;
+  padding: var(--gap) var(--m) 0;
+}
+.coleta__texto { grid-column: 1 / 6; }
+.coleta h2 { font-size: var(--s-xl); line-height: 1; font-weight: 300; }
+.coleta__lead { margin-top: 24px; max-width: 44ch; }
+.coleta__info { margin: 32px 0 0; padding: 24px; background: var(--surface); display: grid; gap: 16px; }
+.coleta__info dt { font-size: var(--s-s); font-weight: 600; color: var(--bronze); text-transform: uppercase; letter-spacing: .06em; }
+.coleta__info dd { margin: 4px 0 0; }
+.coleta__acoes { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+.coleta__fotos { grid-column: 7 / 13; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: sticky; top: 90px; }
+.coleta__fotos figure { margin: 0; }
+.coleta__fotos img { display: block; width: 100%; height: auto; background: var(--surface); }
+@media (max-width: 899px) {
+  .coleta { display: block; }
+  .coleta__fotos { position: static; grid-template-columns: 1fr; margin-top: 32px; }
+}
+
 /* Perguntas frequentes */
 .faq { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; padding: var(--gap) var(--m); }
 .faq__lado { grid-column: 1 / 5; align-self: start; }

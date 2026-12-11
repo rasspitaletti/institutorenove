@@ -36,3 +36,7 @@ out(crop(load('drive/IMG_9485.jpeg'), (0, 0.02, 1, 0.85)), 'dra-azul', [640, 100
 # Perguntas frequentes: imagem editorial da capa do catálogo em PDF (recorte 4:5)
 im = Image.open('materiais/pdf-imagens/p00_x1981.png').convert('RGB'); W, H = im.size; h = min(H, int(W * 5 / 4))
 out(im.crop((0, (H - h) // 2, W, (H - h) // 2 + h)), 'faq-labios', [640])
+
+# Ponto de coleta (Rhema Lab): fotos da sala enviadas ao Drive em 11/12/2026, sem recorte (proporção 3:4 original)
+for nome, arq in [('coleta-sala', 'drive/IMG-20261211-WA0007.jpg'), ('coleta-porta', 'drive/IMG-20261211-WA0006(1).jpg')]:
+    im = load(arq); im.resize((900, round(900 * im.height / im.width)), Image.LANCZOS).save(f'{S}{nome}.webp', quality=80, method=6)
